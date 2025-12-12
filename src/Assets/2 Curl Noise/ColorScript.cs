@@ -8,7 +8,7 @@ public class ColorScript : MonoBehaviour
     [SerializeField] CustomRenderTexture texColor = default!;
     [SerializeField] Material matField = default!;
     float intensity = 0f;
-    const float epsilon = 0.0001f;
+    const float epsilon = 0.001f;
 
     private void Start()
     {
